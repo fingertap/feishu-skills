@@ -1,0 +1,27 @@
+# Sensitive configuration
+contacts.conf
+.env
+*.token
+token.json
+server/tokens/
+server/messages/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# System
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Build artifacts
+repomix-output.xml

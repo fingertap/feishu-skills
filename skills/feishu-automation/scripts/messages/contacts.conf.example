@@ -1,0 +1,26 @@
+# ===========================================
+# 飞书联系人配置
+# ===========================================
+# 格式: 别名=ID
+#
+# 使用方法:
+#   1. 复制此文件为 contacts.conf
+#   2. 运行 list_chat_members.sh <群名> 获取群成员
+#   3. 添加你常用的群聊和联系人
+#   4. 发送消息时可以直接用别名
+#
+# ID 类型:
+#   oc_xxx - 群聊 (chat_id)
+#   ou_xxx - 用户 (open_id)
+#   on_xxx - 用户 (union_id)
+#   xxx@xx - 用户 (email)
+
+# === 当前用户 ===
+# _me 是特殊标记，表示当前用户 (你自己)
+# _me=ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# === 群聊 ===
+# 工作群=oc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# === 用户 ===
+# 张三=ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
