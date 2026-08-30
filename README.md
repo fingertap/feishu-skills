@@ -1,3 +1,5 @@
+
+
 # Feishu Skills for Claude Code
 
 > **_NOTE:_** 这是AI从我自己的skills库里摘出来的，我没有详细测过，欢迎大家提issue，一起把这个skills维护得更好用。我自己的use case可能不能覆盖所有人的需求，例如我没有怎么用到多维表格，一些做电商的朋友可能会比较需要，大家可以直接fork以后PR，后续如果还有值得分享的普适的skills，我也会更新到这个repo里。
@@ -16,7 +18,7 @@ Feishu (飞书/Lark) automation skills for [Claude Code](https://docs.anthropic.
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI 已安装
 - 飞书开放平台账号 (https://open.feishu.cn)
-- jq, curl (一般系统自带)
+- jq, curl, python3 (一般系统自带)
 
 ### 第一步：创建飞书应用
 
